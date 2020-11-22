@@ -1,3 +1,4 @@
+## More detail about:
 * [[Space subdivision|https://github.com/Pilllico/no_mans_space/wiki/Space-Subdivision]]
 * [[Solar system|https://github.com/Pilllico/no_mans_space/wiki/Solar-System]]
 * [[Planet|https://github.com/Pilllico/no_mans_space/wiki/Planets]]
