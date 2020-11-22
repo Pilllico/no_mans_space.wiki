@@ -3,6 +3,8 @@
 * [[Solar system|https://github.com/Pilllico/no_mans_space/wiki/Solar-System]]
 * [[Planet|https://github.com/Pilllico/no_mans_space/wiki/Planets]]
 
+## Attributes:
+**TBD**
 
 ## Parameters:
 * Clustering (Sample resolution), defines the tendency for solar systems to form clusters (0 < float <= 1), 0 -> clusters, 1 -> uniformly distributed.
