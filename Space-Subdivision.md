@@ -2,6 +2,7 @@ Space is subdivided un cubic chunks of dimension SpaceSubdivision. When requesti
 
 ## Attributes:
 * Center, the center of the chunk.
+* SolarSystems, an array of Solar Systems.
 
 ## Parameters:
-* Space subdivision, the dimension of a subdivision chunk (integer).
+* SpaceSubdivision, the dimension of a subdivision chunk (integer > 0).
