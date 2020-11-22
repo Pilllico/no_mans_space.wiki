@@ -12,4 +12,3 @@ Parameters:
 * Space scale multiplier
 * Object scale multiplier
 * Sun buffer multiplier
-* Orbit speed multiplier
